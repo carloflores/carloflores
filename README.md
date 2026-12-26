@@ -25,7 +25,7 @@ I work close to the people who use the software: watching the real workflow, des
       <p>Veterinary practice management for Philippine clinics — appointments, patient records, billing, inventory, and reminders in one operational system.</p>
       <p>
         <code>Vue</code> <code>Supabase</code> <code>PostgreSQL</code> <code>Flutter</code><br>
-        <a href="https://carlodflores.me/projects/vetops/"><strong>Case study →</strong></a> · <a href="https://vetops.me">vetops.me</a>
+        <a href="https://carlodflores.me/projects/vetops/"><strong>Case study →</strong></a> · <a href="https://try.vetops.me">try.vetops.me</a>
       </p>
     </td>
     <td width="50%" valign="top">
