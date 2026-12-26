@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Carlo Flores — cf.">
+  <rect width="1024" height="1024" fill="#161512"/>
+  <circle cx="512" cy="512" r="468" fill="none" stroke="#f6f3ec" stroke-opacity="0.16" stroke-width="2"/>
+  <circle cx="512" cy="512" r="438" fill="none" stroke="#b83b18" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="496" y="576" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="440" letter-spacing="-14" fill="#f6f3ec">cf</text>
+  <circle cx="712" cy="566" r="34" fill="#b83b18"/>
+  <text x="512" y="772" text-anchor="middle" font-family="'Courier New', monospace" font-size="26" letter-spacing="7" fill="#8c8578">MANILA · PHILIPPINES</text>
+</svg>
