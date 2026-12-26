@@ -1,8 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Carlo Flores — cf.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Cartoon corgi avatar for Carlo Flores — Chubby">
   <rect width="1024" height="1024" fill="#161512"/>
   <circle cx="512" cy="512" r="468" fill="none" stroke="#f6f3ec" stroke-opacity="0.16" stroke-width="2"/>
   <circle cx="512" cy="512" r="438" fill="none" stroke="#b83b18" stroke-opacity="0.55" stroke-width="2"/>
-  <text x="496" y="576" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="440" letter-spacing="-14" fill="#f6f3ec">cf</text>
-  <circle cx="712" cy="566" r="34" fill="#b83b18"/>
-  <text x="512" y="772" text-anchor="middle" font-family="'Courier New', monospace" font-size="26" letter-spacing="7" fill="#8c8578">MANILA · PHILIPPINES</text>
+
+  <!-- ears -->
+  <path d="M 346 392 C 312 310 276 220 264 170 C 257 141 280 127 307 139 C 365 166 424 218 462 266 Z" fill="#dd8b3f"/>
+  <path d="M 678 392 C 712 310 748 220 760 170 C 767 141 744 127 717 139 C 659 166 600 218 562 266 Z" fill="#dd8b3f"/>
+  <path d="M 352 336 C 326 276 300 215 292 184 C 288 170 299 165 314 173 C 353 196 392 232 420 268 Z" fill="#f0b08e"/>
+  <path d="M 672 336 C 698 276 724 215 732 184 C 736 170 725 165 710 173 C 671 196 632 232 604 268 Z" fill="#f0b08e"/>
+
+  <!-- head -->
+  <path d="M 512 238 C 672 238 772 355 772 495 C 772 650 665 772 512 772 C 359 772 252 650 252 495 C 252 355 352 238 512 238 Z" fill="#dd8b3f"/>
+
+  <!-- white blaze + muzzle -->
+  <path d="M 512 252 C 540 252 556 330 552 430 C 550 465 548 490 548 512 L 476 512 C 476 490 474 465 472 430 C 468 330 484 252 512 252 Z" fill="#f6f3ec"/>
+  <ellipse cx="512" cy="632" rx="225" ry="142" fill="#f6f3ec"/>
+
+  <!-- eyebrow dots -->
+  <ellipse cx="408" cy="408" rx="27" ry="14" fill="#f0bf86" transform="rotate(-10 408 408)"/>
+  <ellipse cx="616" cy="408" rx="27" ry="14" fill="#f0bf86" transform="rotate(10 616 408)"/>
+
+  <!-- cheeks -->
+  <ellipse cx="346" cy="608" rx="34" ry="22" fill="#f1a38f" opacity="0.6"/>
+  <ellipse cx="678" cy="608" rx="34" ry="22" fill="#f1a38f" opacity="0.6"/>
+
+  <!-- eyes -->
+  <ellipse cx="408" cy="472" rx="32" ry="38" fill="#161512"/>
+  <ellipse cx="616" cy="472" rx="32" ry="38" fill="#161512"/>
+  <circle cx="396" cy="459" r="11" fill="#ffffff"/>
+  <circle cx="420" cy="485" r="5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="604" cy="459" r="11" fill="#ffffff"/>
+  <circle cx="628" cy="485" r="5" fill="#ffffff" opacity="0.8"/>
+
+  <!-- nose -->
+  <path d="M 512 548 C 540 548 562 568 562 592 C 562 614 538 632 512 632 C 486 632 462 614 462 592 C 462 568 484 548 512 548 Z" fill="#161512"/>
+  <ellipse cx="494" cy="568" rx="13" ry="7" fill="#f6f3ec" opacity="0.35" transform="rotate(-20 494 568)"/>
+
+  <!-- tongue -->
+  <path d="M 490 650 C 502 658 522 658 534 650 C 536 700 526 720 512 720 C 498 720 488 700 490 650 Z" fill="#e87b82" stroke="#161512" stroke-width="7" stroke-linejoin="round"/>
+  <line x1="512" y1="674" x2="512" y2="704" stroke="#b8535a" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- mouth -->
+  <path d="M 512 630 L 512 652" fill="none" stroke="#161512" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 512 652 C 496 676 462 674 446 652" fill="none" stroke="#161512" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 512 652 C 528 676 562 674 578 652" fill="none" stroke="#161512" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- caption -->
+  <text x="512" y="858" text-anchor="middle" font-family="'Courier New', monospace" font-size="28" letter-spacing="9" fill="#b4aea2">CHUBBY</text>
+  <circle cx="356" cy="848" r="5" fill="#b83b18"/>
+  <circle cx="668" cy="848" r="5" fill="#b83b18"/>
 </svg>
