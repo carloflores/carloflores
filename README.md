@@ -30,12 +30,12 @@ I work close to the people who use the software: watching the real workflow, des
     </td>
     <td width="50%" valign="top">
       <a href="https://carlodflores.me/projects/txtflow/">
-        <img src="assets/txtflow.jpg" alt="TxtFlow — self-hosted SMS marketing platform" width="100%">
+        <img src="assets/txtflow.jpg" alt="TxtFlow — self-hosted SMS platform with Android gateway and web dashboard" width="100%">
       </a>
       <h3>TxtFlow</h3>
-      <p>Self-hosted SMS marketing gateway that turns an Android phone into a programmable messaging platform — no server, no per-message fees, no middleman.</p>
+      <p>Self-hosted SMS platform: a thin Android gateway, FastAPI control plane, Vue dashboard, and plugin studio. Pair a phone by QR, send from the dashboard or your own API, and keep every message on your own stack.</p>
       <p>
-        <code>Flutter</code> <code>Android</code> <code>REST APIs</code><br>
+        <code>Flutter</code> <code>FastAPI</code> <code>Vue</code> <code>Astro</code> <code>PostgreSQL</code><br>
         <a href="https://carlodflores.me/projects/txtflow/"><strong>Case study →</strong></a> · <a href="https://txtflow.carlodflores.me">txtflow.carlodflores.me</a>
       </p>
     </td>
@@ -73,13 +73,15 @@ More tools and labs — including [PATTY CLI](https://carlodflores.me/projects/p
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/carloflores/txtflow_app">txtflow_app</a></h3>
+      <h3><a href="https://github.com/carloflores/txtflow">txtflow</a></h3>
       <p>
         <img src="https://img.shields.io/badge/Flutter-Dart-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
-        <img src="https://img.shields.io/badge/license-MIT-2f7d4f?style=flat-square" alt="MIT License">
+        <img src="https://img.shields.io/badge/FastAPI-Python-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+        <img src="https://img.shields.io/badge/Vue-dashboard-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue">
+        <img src="https://img.shields.io/badge/license-AGPL--3.0-b83b18?style=flat-square" alt="AGPL-3.0 License">
       </p>
-      <p>Android SMS gateway built with Flutter. Queue outbound SMS from your own backend, receive inbound messages through an API or webhook, track delivery from a dashboard, and onboard phones with QR-based provider pairing.</p>
-      <p><a href="https://github.com/carloflores/txtflow_app"><strong>Repository →</strong></a> · <a href="https://txtflow.carlodflores.me/docs/provider-integration/">Provider integration docs</a></p>
+      <p>Self-hosted SMS platform: a thin Android gateway, FastAPI control plane, Vue dashboard, plugin studio, and public docs. Pair a phone by QR, send from the dashboard or your own API, and keep every message on your own stack.</p>
+      <p><a href="https://github.com/carloflores/txtflow"><strong>Repository →</strong></a> · <a href="https://txtflow.carlodflores.me/docs/">Docs</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/carloflores/cmf-watch-kit">cmf-watch-kit</a></h3>
